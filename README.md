@@ -38,11 +38,11 @@ SQL – Data extraction, cleaning, and transformation
 Power BI – Interactive dashboard creation & DAX calculations
 
 DAX – KPIs, measures, and calculated fields
-├── data/                  # Raw and processed sales datasets
-├── sql/                   # SQL scripts for data cleaning & queries
-├── powerbi/               # Power BI (.pbix) dashboard file
-├── visuals/               # Screenshots and visuals
-├── README.md              # Project documentation
+data                  # Raw and processed sales datasets
+sql                  # SQL scripts for data cleaning & queries
+powerbi               # Power BI (.pbix) dashboard file
+visuals               # Screenshots and visuals
+README.md              # Project documentation
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/a9f04139-34cd-43bd-a228-c15232692812" />
 
 

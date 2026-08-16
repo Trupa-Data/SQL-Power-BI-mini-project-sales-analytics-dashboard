@@ -2,8 +2,8 @@
 Interactive Sales Analytics Dashboard built using SQL + Power BI. Cleaned and modeled sales data, connected Power BI to SQL for live updates, and visualized KPIs like revenue by region, profit margin, and top customers. Showcases SQL joins, DAX, and data storytelling skills
 🧠 Project Overview
 
-As part of my #DataAnalytics journey, I created an interactive Power BI dashboard powered by SQL to uncover key insights into sales performance, customer trends, and profitability.
-The project demonstrates end-to-end data analysis — from cleaning raw data to building insightful business dashboards.
+As part of my DataAnalytics journey, I created an interactive Power BI dashboard powered by SQL to uncover key insights into sales performance, customer trends, and profitability.
+The project demonstrates end-to-end data analysis from cleaning raw data to building insightful business dashboards.
 
 🔍 What I Did
 
@@ -16,8 +16,6 @@ The project demonstrates end-to-end data analysis — from cleaning raw data to 
 🎨 Designed an interactive Power BI dashboard for actionable business insights.
 
 📊 Dashboard Highlights
-
-(Add your Power BI dashboard screenshot or preview here)
 
 Sales by Region: The West region leads in total sales.
 

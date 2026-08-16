@@ -1,48 +1,48 @@
-# SQL-Power-BI-mini-project-sales-analytics-dashboard
-Interactive Sales Analytics Dashboard built using SQL + Power BI. Cleaned and modeled sales data, connected Power BI to SQL for live updates, and visualized KPIs like revenue by region, profit margin, and top customers. Showcases SQL joins, DAX, and data storytelling skills
-🧠 Project Overview
+# SQL + Power BI — Sales Analytics Dashboard
 
-As part of my DataAnalytics journey, I created an interactive Power BI dashboard powered by SQL to uncover key insights into sales performance, customer trends, and profitability.
-The project demonstrates end-to-end data analysis from cleaning raw data to building insightful business dashboards.
+A Power BI dashboard connected to a SQL database, built to track sales performance, customer behavior, and profitability. It goes beyond a static report — Power BI is connected live to SQL, so the visuals update as the underlying data changes.
 
-🔍 What I Did
+## Why I built this
 
-🧹 Cleaned and transformed raw sales data using SQL.
+I wanted a project that covered the full analyst workflow — cleaning messy raw data, modeling relationships between real tables, and turning that into a dashboard a business user could actually act on. This project handles that end to end: SQL for cleaning and transformation, Power BI for modeling and visuals, DAX for the KPIs.
 
-🔗 Connected Power BI to the SQL database for real-time and dynamic updates.
+## What I did
 
-📈 Modeled relationships between Customers, Orders, and Products tables.
+- Cleaned and transformed raw sales data using SQL
+- Connected Power BI directly to the SQL database for live, dynamic updates
+- Modeled relationships between the Customers, Orders, and Products tables
+- Built an interactive dashboard around the KPIs that matter most for sales performance
 
-🎨 Designed an interactive Power BI dashboard for actionable business insights.
+## Dashboard highlights
 
-📊 Dashboard Highlights
+- **Sales by region** — the West region leads in total sales
+- **Monthly sales trend** — steady growth with a mid-year peak
+- **Top 10 customers** — identified with SQL window functions, ranked by revenue
+- **Profit margin by category** — Electronics contributes the highest profit share
 
-Sales by Region: The West region leads in total sales.
+## Key insights
 
-Monthly Sales Trend: Consistent growth with mid-year peaks.
+- The West region contributed 35% of total sales
+- Repeat customers generated over 60% of revenue
+- Profit margins improved 8% year-over-year
 
-Top 10 Clients: Identified using SQL window functions, ranked by revenue.
+## Tools & skills used
 
-Profit Margin by Category: Electronics contributes the highest profit share.
+- **SQL** — data extraction, cleaning, and transformation
+- **Power BI** — interactive dashboard creation
+- **DAX** — KPIs, measures, and calculated fields
+- **Data modeling** — relationships between Customers, Orders, and Products
+- **Business intelligence** — translating raw data into actionable insights
 
-💡 Key Insights
+## Project structure
 
-✅ The West region contributed 35% of total sales.
-✅ Repeat customers generated over 60% of revenue.
-✅ Profit margins improved by 8% year-over-year.
 
-🛠 Tools & Skills Used
+├── data/        # Raw and processed sales datasets
+├── sql/         # SQL scripts for data cleaning & queries
+├── powerbi/     # Power BI (.pbix) dashboard file
+├── visuals/     # Screenshots and visuals
+└── README.md    # Project documentation
 
-SQL – Data extraction, cleaning, and transformation
-
-Power BI – Interactive dashboard creation & DAX calculations
-
-DAX – KPIs, measures, and calculated fields
-data                  # Raw and processed sales datasets
-sql                  # SQL scripts for data cleaning & queries
-powerbi               # Power BI (.pbix) dashboard file
-visuals               # Screenshots and visuals
-README.md              # Project documentation
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/a9f04139-34cd-43bd-a228-c15232692812" />
 
 
